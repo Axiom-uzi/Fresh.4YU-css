@@ -1,0 +1,117 @@
+/* =========================================
+   FRESH.4YU — ROOT DESIGN SYSTEM
+   ========================================= */
+
+:root {
+
+  /* BRAND COLOURS */
+  --color-primary: #1F6F4A;
+  --color-primary-hover: #14503A;
+
+  /* BACKGROUNDS */
+  --color-background: #F6F7F4;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #E3E8E2;
+
+  /* TEXT */
+  --color-text-primary: #1A1D1B;
+  --color-text-secondary: #5B635E;
+  --color-text-muted: #8A928D;
+  --color-text-white: #FFFFFF;
+
+  /* BORDERS */
+  --color-border: #C9CEC8;
+  --color-border-light: #E2E5E1;
+
+  /* STATUS COLOURS */
+  --color-success-bg: #E3F1E8;
+  --color-success-text: #1F6F4A;
+
+  --color-pending-bg: #FDEFD9;
+  --color-pending-text: #8A4B00;
+
+  /* TYPOGRAPHY */
+  --font-primary: 'Inter', system-ui, sans-serif;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-md: 17px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* BORDER RADIUS */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* BUTTONS */
+  --button-height: 44px;
+  --button-height-lg: 48px;
+
+  /* LAYOUT */
+  --page-max-width: 1200px;
+  --mobile-width: 390px;
+  --mobile-height: 844px;
+
+  /* SHADOWS */
+  --shadow-card: none;
+  --shadow-modal: 0 4px 16px rgba(26, 29, 27, 0.08);
+
+  /* TRANSITIONS */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+
+}
+
+/* =========================================
+   GLOBAL BASE STYLES
+   ========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
